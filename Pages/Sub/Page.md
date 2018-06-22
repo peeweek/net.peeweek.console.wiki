@@ -1,4 +1,4 @@
-![](../image.png)
+![](Pages/image.png)
 
-Subpage [GO BACK](../Test.md)
+Subpage [GO BACK](Pages/Sub/Test.md)
 
