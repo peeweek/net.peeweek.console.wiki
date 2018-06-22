@@ -1,5 +1,5 @@
 Welcome to the Console wiki!
 
-[Test Page](Test.md)
+[Test Page](Test)
 
 ![Test Image](Pages/image.png)
